@@ -1,0 +1,8 @@
+.env
+.env.*
+!.env.example
+/.mockmee-local/
+/.pnpm-store/
+/target/
+*.log
+.DS_Store

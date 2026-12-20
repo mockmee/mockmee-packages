@@ -1,0 +1,10 @@
+[package]
+name = "mockmee-zcash"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+zcash_address = "0.15"
+zcash_protocol = "0.12"
+zip321 = "0.11"
+thiserror.workspace = true
